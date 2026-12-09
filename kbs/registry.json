@@ -1,0 +1,294 @@
+{
+  "kb_operasyon": {
+    "name": "Operasyon Prosedürleri",
+    "backend": "lancedb",
+    "folder": "data/kb_operasyon",
+    "docs": [
+      {
+        "file": "OP-01_bireysel_hesap_acilisi.md",
+        "title": "OP-01_bireysel_hesap_acilisi"
+      },
+      {
+        "file": "OP-02_tuzel_hesap_acilisi.md",
+        "title": "OP-02_tuzel_hesap_acilisi"
+      },
+      {
+        "file": "OP-03_kart_blokaj_ve_itiraz.md",
+        "title": "OP-03_kart_blokaj_ve_itiraz"
+      },
+      {
+        "file": "OP-04_kyc_guncelleme.md",
+        "title": "OP-04_kyc_guncelleme"
+      },
+      {
+        "file": "OP-05_musteri_sikayetleri.md",
+        "title": "OP-05_musteri_sikayetleri"
+      },
+      {
+        "file": "OP-06_eft_fast_iade.md",
+        "title": "OP-06_eft_fast_iade"
+      }
+    ],
+    "n_chunks": 24,
+    "description": {
+      "summary": "Operasyon Prosedürleri adlı bilgi tabanı, bankanın çeşitli hesap açılış ve müşteri işlem prosedürlerini içerir. Müşteri bilgilerinin güncellenmesi, müşteri şikayetlerinin yönetimi, kart blokajları, harcama itirazları, EFT/FAST transferlerinin iadesi gibi konuları kapsar. Bu bilgi tabanı, gerçek bir bankanın prosedürlerini yansıtmamakta ve kurgusal bir bankanın prosedürlerini temsil etmektedir.",
+      "covers": [
+        "Bireysel Vadesiz Hesap Açılış",
+        "Tüzel Kişi Hesap Açılış",
+        "Kart Blokajı, Kayıp/Çalıntı ve Harcama İtirazı",
+        "Müşteri Bilgilerinin Güncellenmesi (KYC)",
+        "Müşteri Şikâyetlerinin Yönetimi",
+        "Hatalı EFT/FAST Transferlerinin İadesi"
+      ],
+      "not_covers": [
+        "Müşteri Hizmetleri",
+        "Finansal Ürün Satışları",
+        "Kredi Verme ve Yönetimi"
+      ],
+      "example_questions": [
+        "Bireysel vadesiz hesap açılışında hangi belgeler gereklidir?",
+        "Tüzel kişi hesap açılışında hangi belgeler gereklidir?",
+        "Kart blokajı nedeniyle müşteriye ne yapılıyor?",
+        "Müşteri bilgilerinin güncellemesi ne zaman yapılmalı?",
+        "Müşteri şikayetlerinin nasıl yönetilir?",
+        "Hatalı EFT/FAST transferlerinin nasıl iadesi yapılır?"
+      ]
+    }
+  },
+  "kb_urun_ucret": {
+    "name": "Ürün ve Ücret Tarifeleri",
+    "backend": "qdrant",
+    "folder": "data/kb_urun_ucret",
+    "docs": [
+      {
+        "file": "bireysel_emlak_katilim_urun_hizmet_ucretleri.pdf",
+        "title": "Türkiye Emlak Katılım Ürün ve Hizmet Ücretleri"
+      },
+      {
+        "file": "bireysel_tcmb_ucret_teblig_uygulama_talimati.pdf",
+        "title": "TCMB Finansal Tüketici Ücretleri Tebliği Uygulama Talimatı (13 Ocak 2026)"
+      },
+      {
+        "file": "bireysel_tkbb_ucretlendirilebilecek_urunler_izahname.pdf",
+        "title": "TKBB 2020/7 Sayılı Tebliğ Kapsamında Ücretlendirilebilecek Ürün ve Hizmetler İzahnamesi"
+      },
+      {
+        "file": "kurumsal_garanti_ticari_urun_hizmet_ucretleri.pdf",
+        "title": "Garanti BBVA Ticari Ürün ve Hizmet Ücretleri"
+      },
+      {
+        "file": "kurumsal_ing_tuzel_urun_hizmet_ucretleri.pdf",
+        "title": "ING Tüzel Ürün ve Hizmet Ücretleri"
+      }
+    ],
+    "n_chunks": 169,
+    "description": {
+      "summary": "Bu bilgi tabanı, çeşitli bankaların ve kurumların ürün ve ücret tarifelerini içeriyor. Özellikle finansal ürünler ve hizmetler için uygulanan ücretler hakkında bilgi sağlar.",
+      "covers": [
+        "banka ürünlerinin ücretleri",
+        "kredi ve finansman ürünlerinin ücretleri",
+        "para çekme ve yatırma ücretleri",
+        "ATM işlemlerinin ücretleri",
+        "nakit yönetimi ücretleri",
+        "kredi kartı işlemlerinin ücretleri",
+        "ücretlendirilebilecek hizmetler"
+      ],
+      "not_covers": [
+        "finansal tüketicilerin hakları",
+        "kamu kurumları ile ilgili ücretler",
+        "dış ticaret işlemlerindeki ücretler",
+        "tüketicinin kredi kullanımına ilişkin ücretler"
+      ],
+      "example_questions": [
+        "Garanti BBVA'nın para çekme ücretleri ne kadardır?",
+        "TCMB'nin finansal tüketicilerin ücretleri hakkında ne tür talimatlar veriyor?",
+        "ING Tüzel Ürün ve Hizmet Ücretleri'nde kredi ödemeleri için ne tür ücretler uygulanır?",
+        "Türkiye Emlak Katılım Ürün ve Hizmet Ücretleri'nde nakit avans ücretleri ne kadardır?",
+        "TKBB 2020/7 Sayılı Tebliğ Kapsamında ücretlendirilebilecek hizmetler hangileridir?"
+      ]
+    }
+  },
+  "kb_bddk": {
+    "name": "BDDK Düzenlemeleri",
+    "backend": "chroma",
+    "folder": "data/kb_bddk",
+    "docs": [
+      {
+        "file": "5411_bankacilik_kanunu.pdf",
+        "title": "5411 sayılı Bankacılık Kanunu"
+      },
+      {
+        "file": "destek_hizmeti_yonetmeligi.pdf",
+        "title": "Bankaların Destek Hizmeti Almalarına İlişkin Yönetmelik"
+      },
+      {
+        "file": "kredi_islemleri_yonetmeligi.pdf",
+        "title": "Bankaların Kredi İşlemlerine İlişkin Yönetmelik"
+      },
+      {
+        "file": "kredilerin_siniflandirilmasi_karsiliklar_yonetmeligi.pdf",
+        "title": "Kredilerin Sınıflandırılması ve Bunlar İçin Ayrılacak Karşılıklara İlişkin Usul ve Esaslar Hakkında Yönetmelik"
+      },
+      {
+        "file": "mevduat_katilim_fonu_yonetmeligi.pdf",
+        "title": "Mevduat ve Katılım Fonunun Kabulüne, Çekilmesine ve Zamanaşımına Uğrayan Mevduat, Katılım Fonu, Emanet ve Alacaklara İlişkin Yönetmelik"
+      },
+      {
+        "file": "sir_niteligindeki_bilgiler_yonetmeligi.pdf",
+        "title": "Sır Niteliğindeki Bilgilerin Paylaşılması Hakkında Yönetmelik"
+      }
+    ],
+    "n_chunks": 597,
+    "description": {
+      "summary": "Bilgi tabanı, Bankacılık Kanunu ve ilgili yönetmeliklerle ilgili detaylı kuralları içerir. Genellikle bankaların operasyonel ve düzenlemeleri, kredi işlemlerini, mevduat ve katkılara ilişkin kuralları ve sır bilgilerinin paylaşımına dair kuralları kapsar.",
+      "covers": [
+        "Bankacılık Kanunu",
+        "Destek hizmetleri",
+        "Kredi işlemlerinin sınıflandırılması",
+        "Mevduat ve katkılara ilişkin kurallar",
+        "Sır bilgilerinin paylaşımı"
+      ],
+      "not_covers": [
+        "Finansal piyasa operasyonları",
+        "Muhasebe standartları",
+        "Teknolojik sistemlerin detaylı açıklamaları"
+      ],
+      "example_questions": [
+        "Bankaların destek hizmeti almadan önce ne yapmalar?",
+        "Kredi işlemlerinin sınıflandırılması neye göre yapılır?",
+        "Mevduat ve katkılara ilişkin kurallar nelerdir?",
+        "Sır bilgilerinin paylaşımı ne tür durumlarda yapılabilir?",
+        "Bankaların yıllık denetimleri nasıl yapılır?"
+      ]
+    }
+  },
+  "kb_kvkk_masak": {
+    "name": "KVKK ve MASAK",
+    "backend": "chroma",
+    "folder": "data/kb_kvkk_masak",
+    "docs": [
+      {
+        "file": "5549_suc_gelirlerinin_aklanmasi_kanunu.pdf",
+        "title": "5549 sayılı Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanun"
+      },
+      {
+        "file": "6698_kvkk.pdf",
+        "title": "6698 sayılı Kişisel Verilerin Korunması Kanunu"
+      },
+      {
+        "file": "masak_bankalar_sib_rehberi.pdf",
+        "title": "MASAK Bankalar İçin Şüpheli İşlem Bildirim Rehberi"
+      },
+      {
+        "file": "masak_terorun_finansmani_rehberi.pdf",
+        "title": "MASAK Finansal Kuruluşlara Yönelik Terörizmin Finansmanıyla Mücadele Rehberi"
+      }
+    ],
+    "n_chunks": 239,
+    "description": {
+      "summary": "Bu bilgi tabanı, Suç Gelirlerinin Aklanmasının Önlenmesi ve Terörizmin Finansmanıyla Mücadele ile ilgili yasalar ve rehberler hakkında bilgi içerir. Özellikle bankalar ve finansal kurumlara yönelik yükümlülükleri ve işlemler hakkında detaylı bilgiler sunar.",
+      "covers": [
+        "Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanun",
+        "Kişisel Verilerin Korunması Kanunu",
+        "MASAK Bankalar İçin Şüpheli İşlem Bildirim Rehberi",
+        "MASAK Finansal Kuruluşlara Yönelik Terörizmin Finansmanıyla Mücadele Rehberi"
+      ],
+      "not_covers": [
+        "Avukatlık Hukuku",
+        "Muhasebe Hukuku",
+        "İşletme Hukuku",
+        "Mülkiyet Hukuku"
+      ],
+      "example_questions": [
+        "MASAK Bankalar İçin Şüpheli İşlem Bildirim Rehberi'ne göre, hangi durumlarda müşteri kimlik tespiti yapılmaz?",
+        "6698 sayılı Kişisel Verilerin Korunması Kanunu'na göre, veri sorumlusu hangi bilgileri vericiye bildirmelidir?",
+        "MASAK Finansal Kuruluşlara Yönelik Terörizmin Finansmanıyla Mücadele Rehberi'ne göre, finansal kurumlar terörizmin finansmanıyla mücadelede hangi yükümlülüklerle karşı karşıya kalabilirler?"
+      ]
+    }
+  },
+  "kb_tuketici": {
+    "name": "Tüketici Koruma ve Şikâyet",
+    "backend": "qdrant",
+    "folder": "data/kb_tuketici",
+    "docs": [
+      {
+        "file": "5464_banka_kartlari_kredi_kartlari_kanunu.pdf",
+        "title": "5464 sayılı Banka Kartları ve Kredi Kartları Kanunu"
+      },
+      {
+        "file": "6502_tuketicinin_korunmasi_kanunu.pdf",
+        "title": "6502 sayılı Tüketicinin Korunması Hakkında Kanun"
+      },
+      {
+        "file": "tbb_bireysel_musteri_hakem_heyeti_teblig.pdf",
+        "title": "TBB Bireysel Müşteri Hakem Heyeti Tebliği"
+      }
+    ],
+    "n_chunks": 275,
+    "description": {
+      "summary": "Bu bilgi tabanı, tüketici koruması ve şikayetlerle ilgili yasal düzenlemeleri içerir, özellikle banka kartları ve kredi kartları ile ilgili kanunları ve bireysel müşteri hakem heyeti kurallarını içermektedir.",
+      "covers": [
+        "banka kartları ve kredi kartları",
+        "tüketicinin korunması",
+        "bireysel müşteri hakem heyeti"
+      ],
+      "not_covers": [
+        "fiyat karşılaştırması",
+        "ürün garanti politikaları",
+        "mesafeli sözleşme"
+      ],
+      "example_questions": [
+        "Banka kartı kullanımında hata yapıldığında ne yapmalıyım?",
+        "Tüketicinin korunması Hakkında Kanun'unda hangi ürünler garantiye sahip?",
+        "Bireysel Müşteri Hakem Heyeti'ne başvurmak için ne gereklilikler var?"
+      ]
+    }
+  },
+  "kb_ik_etik": {
+    "name": "İK ve Etik İlkeler",
+    "backend": "lancedb",
+    "folder": "data/kb_ik_etik",
+    "docs": [
+      {
+        "file": "isbank_etik_ilkeler_calisma_kurallari.pdf",
+        "title": "İş Bankası Etik İlkeler ve Çalışma Kuralları"
+      },
+      {
+        "file": "nurolbank_davranis_kurallari_2025.pdf",
+        "title": "Nurol Yatırım Bankası Davranış Kurallarımız ve Çalışma İlkeleri Politikası (2025)"
+      },
+      {
+        "file": "vakifbank_etik_ilkeler_politikasi.pdf",
+        "title": "VakıfBank Etik İlkeler Politikası"
+      }
+    ],
+    "n_chunks": 97,
+    "description": {
+      "summary": "Bu bilgi tabanı, çeşitli bankaların etik ilkeleri ve çalışma kuralları hakkında bilgi içerir. Genellikle çalışanların davranışlarını ve iş süreçlerini düzenleyen kurallar içermektedir.",
+      "covers": [
+        "Etik İlkeler",
+        "Çalışma Kuralları",
+        "Kişisel Verilerin Korunması",
+        "İş Ahlakı",
+        "İnsan Hakları",
+        "Çalışma Ortamı",
+        "Risk Yönetimi",
+        "İş Sağlığı ve Güvenliği"
+      ],
+      "not_covers": [
+        "Finansal Politikalar",
+        "Satın Alma Politikaları",
+        "Tedarikçi İlişkileri"
+      ],
+      "example_questions": [
+        "Bankaların etik ilkeleri nelerdir?",
+        "Çalışanların davranışlarında hangi kurallar geçerli?",
+        "Kişisel verilerin korunması konusunda ne tür kurallar var?",
+        "İnsan haklarına dair bankaların politikaları nedir?",
+        "Çalışma ortamında hangi ilkelere uyulmalıdır?",
+        "Risk yönetimi konusunda bankalar ne yapar?",
+        "Bankaların iş sağlığı ve güvenliği politikaları nelerdir?"
+      ]
+    }
+  }
+}

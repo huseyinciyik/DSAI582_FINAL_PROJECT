@@ -17,3 +17,6 @@ eval/results/*.tmp
 
 # downloaded source documents (fetch with: python scripts/download_data.py)
 data/kb_*/*.pdf
+
+# chunk dumps (rebuilt by python -m ingest.build)
+kbs/chunks/
