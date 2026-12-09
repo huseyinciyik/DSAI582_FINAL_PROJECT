@@ -22,6 +22,18 @@ A no-code builder that lets non-technical teams create their own knowledge bases
 | `data/kb_ik_etik` | HR and code-of-conduct policies |
 | `data/kb_operasyon` | Operational procedures |
 
+## Setup
+
+Requirements: Python 3.11+ and [Ollama](https://ollama.com).
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+ollama pull bge-m3        # multilingual embedding model
+ollama pull qwen2.5:7b    # LLM used by all systems
+```
+
 ## Getting the data
 
 The public source documents are not stored in this repository. Their URLs are listed in `data/sources.json`; download them with:
