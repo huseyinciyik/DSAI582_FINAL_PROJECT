@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+
+# vector store files (rebuilt from data/)
+vectordb/
+*.lance/
+chroma_db/
+qdrant_db/
+
+# experiment outputs
+eval/results/*.tmp
