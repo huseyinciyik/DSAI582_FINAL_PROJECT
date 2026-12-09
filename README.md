@@ -22,10 +22,21 @@ A no-code builder that lets non-technical teams create their own knowledge bases
 | `data/kb_ik_etik` | HR and code-of-conduct policies |
 | `data/kb_operasyon` | Operational procedures |
 
+## Getting the data
+
+The public source documents are not stored in this repository. Their URLs are listed in `data/sources.json`; download them with:
+
+```bash
+python scripts/download_data.py
+```
+
+This fetches 21 PDFs (~10 MB) into the `data/kb_*` folders. The operational procedures in `data/kb_operasyon/` are synthetic documents written for this project for a fictional bank ("Örnek Bank A.Ş."); they are stored in the repository.
+
 ## Repository layout
 
 ```
-data/     source documents, one folder per knowledge base
+data/     source documents, one folder per knowledge base (+ sources.json)
+scripts/  data download script
 ingest/   parsing, chunking, embedding, auto tool descriptions
 stores/   common vector-store interface and backend adapters
 agent/    LangGraph agent

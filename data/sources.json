@@ -1,0 +1,33 @@
+{
+  "kb_bddk": [
+    {"file": "5411_bankacilik_kanunu.pdf", "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5411.pdf", "title": "5411 sayılı Bankacılık Kanunu", "source": "Mevzuat Bilgi Sistemi"},
+    {"file": "kredi_islemleri_yonetmeligi.pdf", "url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.40520.pdf", "title": "Bankaların Kredi İşlemlerine İlişkin Yönetmelik", "source": "Mevzuat Bilgi Sistemi"},
+    {"file": "kredilerin_siniflandirilmasi_karsiliklar_yonetmeligi.pdf", "url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.22599.pdf", "title": "Kredilerin Sınıflandırılması ve Bunlar İçin Ayrılacak Karşılıklara İlişkin Usul ve Esaslar Hakkında Yönetmelik", "source": "Mevzuat Bilgi Sistemi"},
+    {"file": "destek_hizmeti_yonetmeligi.pdf", "url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.15481.pdf", "title": "Bankaların Destek Hizmeti Almalarına İlişkin Yönetmelik", "source": "Mevzuat Bilgi Sistemi"},
+    {"file": "mevduat_katilim_fonu_yonetmeligi.pdf", "url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.10735.pdf", "title": "Mevduat ve Katılım Fonunun Kabulüne, Çekilmesine ve Zamanaşımına Uğrayan Mevduat, Katılım Fonu, Emanet ve Alacaklara İlişkin Yönetmelik", "source": "Mevzuat Bilgi Sistemi"},
+    {"file": "sir_niteligindeki_bilgiler_yonetmeligi.pdf", "url": "https://www.mevzuat.gov.tr/MevzuatMetin/yonetmelik/7.5.39171.pdf", "title": "Sır Niteliğindeki Bilgilerin Paylaşılması Hakkında Yönetmelik", "source": "Mevzuat Bilgi Sistemi"}
+  ],
+  "kb_kvkk_masak": [
+    {"file": "6698_kvkk.pdf", "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6698.pdf", "title": "6698 sayılı Kişisel Verilerin Korunması Kanunu", "source": "Mevzuat Bilgi Sistemi"},
+    {"file": "5549_suc_gelirlerinin_aklanmasi_kanunu.pdf", "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5549.pdf", "title": "5549 sayılı Suç Gelirlerinin Aklanmasının Önlenmesi Hakkında Kanun", "source": "Mevzuat Bilgi Sistemi"},
+    {"file": "masak_bankalar_sib_rehberi.pdf", "url": "https://ms.hmb.gov.tr/uploads/sites/12/2021/02/Bankalar.pdf", "title": "MASAK Bankalar İçin Şüpheli İşlem Bildirim Rehberi", "source": "MASAK"},
+    {"file": "masak_terorun_finansmani_rehberi.pdf", "url": "https://ms.hmb.gov.tr/uploads/sites/12/2022/11/Finansal-Kuruluslara-Yonelik-Terorizmin-Finansmaniyla-Mucadele-Rehberi.pdf", "title": "MASAK Finansal Kuruluşlara Yönelik Terörizmin Finansmanıyla Mücadele Rehberi", "source": "MASAK"}
+  ],
+  "kb_urun_ucret": [
+    {"file": "bireysel_tcmb_ucret_teblig_uygulama_talimati.pdf", "url": "https://www.tcmb.gov.tr/wps/wcm/connect/9fcd654e-65a7-4c42-8292-06ec3846e751/2023-39%2Bsay%C4%B1l%C4%B1%2BFT%2BTebli%C4%9Fi%2BUygulama%2BTalimat%C4%B1%2B-13%2BOcak%2B2026.pdf?MOD=AJPERES", "title": "TCMB Finansal Tüketici Ücretleri Tebliği Uygulama Talimatı (13 Ocak 2026)", "source": "TCMB"},
+    {"file": "bireysel_tkbb_ucretlendirilebilecek_urunler_izahname.pdf", "url": "https://www.tkbb.org.tr/upload/TKBB_2020_7_Sayili_Teblig_Kapsaminda_Ucretlendirilebilecek_Urun_ve_Hizmetlere_iliskin_izahname-revize%20(1).pdf", "title": "TKBB 2020/7 Sayılı Tebliğ Kapsamında Ücretlendirilebilecek Ürün ve Hizmetler İzahnamesi", "source": "TKBB"},
+    {"file": "bireysel_emlak_katilim_urun_hizmet_ucretleri.pdf", "url": "https://www.tombank.com.tr/assets/images/doc/urun_ve_hizmet_ucretleri.pdf", "title": "Türkiye Emlak Katılım Ürün ve Hizmet Ücretleri", "source": "Türkiye Emlak Katılım Bankası"},
+    {"file": "kurumsal_garanti_ticari_urun_hizmet_ucretleri.pdf", "url": "https://www.garantibbva.com.tr/content/dam/public-website/pdf/urun-ve-hizmet-ucretleri/garantibbva-ticari-urun-hizmet-ucretleri.pdf", "title": "Garanti BBVA Ticari Ürün ve Hizmet Ücretleri", "source": "Garanti BBVA"},
+    {"file": "kurumsal_ing_tuzel_urun_hizmet_ucretleri.pdf", "url": "https://www.ing.com.tr/F/Documents/pdf/Tuzel_Urun_ve_Hizmet_Ucretleri_Web_Konsolide_.pdf", "title": "ING Tüzel Ürün ve Hizmet Ücretleri", "source": "ING Türkiye"}
+  ],
+  "kb_tuketici": [
+    {"file": "6502_tuketicinin_korunmasi_kanunu.pdf", "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.6502.pdf", "title": "6502 sayılı Tüketicinin Korunması Hakkında Kanun", "source": "Mevzuat Bilgi Sistemi"},
+    {"file": "5464_banka_kartlari_kredi_kartlari_kanunu.pdf", "url": "https://www.mevzuat.gov.tr/MevzuatMetin/1.5.5464.pdf", "title": "5464 sayılı Banka Kartları ve Kredi Kartları Kanunu", "source": "Mevzuat Bilgi Sistemi"},
+    {"file": "tbb_bireysel_musteri_hakem_heyeti_teblig.pdf", "url": "https://m.garantibbva.com.tr/content/dam/public-website/pdf/diger/TBB-hakem-heyeti-teblig.pdf", "title": "TBB Bireysel Müşteri Hakem Heyeti Tebliği", "source": "TBB (Garanti BBVA kopyası)"}
+  ],
+  "kb_ik_etik": [
+    {"file": "isbank_etik_ilkeler_calisma_kurallari.pdf", "url": "https://www.isbank.com.tr/bankamizi-taniyin/Documents/yatirimci-iliskileri/etik_ilkeler_ve_calisma_kurallari.pdf", "title": "İş Bankası Etik İlkeler ve Çalışma Kuralları", "source": "Türkiye İş Bankası"},
+    {"file": "vakifbank_etik_ilkeler_politikasi.pdf", "url": "https://vbassets.vakifbank.com.tr/bankamiz/yatirimci-iliskileri/politikalar-tr/vakifbank-etik-ilkeler-politikasi.pdf", "title": "VakıfBank Etik İlkeler Politikası", "source": "VakıfBank"},
+    {"file": "nurolbank_davranis_kurallari_2025.pdf", "url": "https://www.nurolbank.com.tr/tr/images/pdf/Davranis-kurallarimiz-ve-calisma-ilkeleri-politikasi-2025.pdf", "title": "Nurol Yatırım Bankası Davranış Kurallarımız ve Çalışma İlkeleri Politikası (2025)", "source": "Nurol Yatırım Bankası"}
+  ]
+}
