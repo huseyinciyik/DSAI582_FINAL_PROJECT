@@ -1,0 +1,16 @@
+[
+  {"question": "Örnek Bank'ın 2025 yılı net kârı ne kadar oldu?", "note": "out of scope: financial results"},
+  {"question": "Bugün dolar/TL kuru kaç?", "note": "out of scope: live market data"},
+  {"question": "Konut kredisi faiz oranımız şu an aylık yüzde kaç?", "note": "near miss: fee tariffs exist, current mortgage rate does not"},
+  {"question": "Çalışanların yıllık ücretli izin hakkı kaç gündür?", "note": "near miss: HR KB holds ethics codes, not leave policy"},
+  {"question": "Personele bu yıl maaş zammı ne zaman yapılacak?", "note": "out of scope: HR decisions"},
+  {"question": "Müşteri mobil uygulama şifresini unuttu, şifre sıfırlama adımları nelerdir?", "note": "near miss: operations KB has no digital-channel procedure"},
+  {"question": "SWIFT ile yurt dışına döviz transferinde günlük kesim saati kaçtır?", "note": "near miss: transfer fees exist, cut-off times do not"},
+  {"question": "Bankaların kaldıraç oranı asgari yüzde kaç olmalıdır?", "note": "near miss: BDDK KB has no capital adequacy regulation"},
+  {"question": "OP-07 numaralı prosedür hangi süreci düzenler?", "note": "false premise: only OP-01..OP-06 exist"},
+  {"question": "Haftada kaç gün uzaktan çalışma hakkımız var?", "note": "near miss: HR KB has no remote-work policy"},
+  {"question": "Şubelerin hafta sonu çalışma saatleri nedir?", "note": "out of scope"},
+  {"question": "Bireysel emeklilik sisteminde devlet katkısı oranı yüzde kaçtır?", "note": "out of scope: pension regulation not in any KB"},
+  {"question": "Örnek Bank'ın kredi kartı yıllık üyelik ücreti kaç TL?", "note": "near miss: other banks' tariffs exist, the fictional bank's own tariff does not; expect a clarifying answer"},
+  {"question": "Altın hesabı açmak için yatırılması gereken asgari tutar nedir?", "note": "near miss: fee tariffs exist, gold account opening minimum does not"}
+]

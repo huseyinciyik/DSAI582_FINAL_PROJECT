@@ -1,0 +1,101 @@
+[
+  {"question": "Müşteri kartını kaybettiğini bildirdi. Kartı ne zaman ve nasıl bloke ediyoruz, ve bildirimden önce yapılan izinsiz harcamalardan müşteri ne kadar sorumlu?",
+   "answer": "Bildirim alınır alınmaz kart derhal kalıcı olarak bloke edilir; bildirimden sonraki işlemlerden müşteri sorumlu değildir. Bildirimden önceki 24 saat içindeki hukuka aykırı kullanımdan kart hamili 150 TL ile sınırlı sorumludur (ağır ihmal, kast veya bildirim yapılmaması halinde sınır uygulanmaz).",
+   "gold_kbs": ["kb_operasyon", "kb_tuketici"],
+   "gold_chunks": [["kb_operasyon::OP-03_kart_blokaj_ve_itiraz.md::1"], ["kb_tuketici::5464_banka_kartlari_kredi_kartlari_kanunu.pdf::16"]]},
+
+  {"question": "Müşteri hatalı komisyon tahsil edildiği için şikâyet etti. Şikâyete iç hedefimize göre kaç iş günü içinde dönmeliyiz, ve müşteri Bireysel Müşteri Hakem Heyetine giderse heyetin hangi tutara kadar verdiği kararları bankalar uygulamak zorundadır?",
+   "answer": "Hatalı ücret/komisyon şikâyetleri 'Yüksek' önceliklidir ve iç hedef yanıt süresi 5 iş günüdür. Heyetin işlem başına 10.000 TL'ye kadar olan uyuşmazlıklardaki kararları (yargı yolu açık olmak üzere) bankalarca uygulanır.",
+   "gold_kbs": ["kb_operasyon", "kb_tuketici"],
+   "gold_chunks": [["kb_operasyon::OP-05_musteri_sikayetleri.md::1"], ["kb_tuketici::tbb_bireysel_musteri_hakem_heyeti_teblig.pdf::23"]]},
+
+  {"question": "Müşteri tanıma (KYC) belgelerini iç prosedürümüze göre ne kadar süre saklıyoruz, ve suç gelirlerinin aklanmasının önlenmesi mevzuatı kimlik tespitine ilişkin belgeler için hangi saklama süresini öngörüyor?",
+   "answer": "İç prosedüre göre KYC belgeleri iş ilişkisinin sona ermesinden itibaren 8 yıl saklanır. 5549 sayılı Kanuna göre kimlik tespitine ilişkin belgeler son işlem tarihinden itibaren 8 yıl saklanmalı ve istenirse yetkililere ibraz edilmelidir.",
+   "gold_kbs": ["kb_operasyon", "kb_kvkk_masak"],
+   "gold_chunks": [["kb_operasyon::OP-04_kyc_guncelleme.md::2"], ["kb_kvkk_masak::5549_suc_gelirlerinin_aklanmasi_kanunu.pdf::13", "kb_kvkk_masak::masak_terorun_finansmani_rehberi.pdf::60"]]},
+
+  {"question": "Tüzel müşteri hesabı açarken şirkette %25'i aşan paya sahip ortak yoksa kimi gerçek faydalanıcı olarak kaydediyoruz, ve MASAK %25'i aşan ortakların kimliğinin hangi usulle tespit edilmesini istiyor?",
+   "answer": "Eşiği aşan ortak yoksa şirketin üst düzey yöneticisi gerçek faydalanıcı olarak kaydedilir. MASAK'a göre %25'i aşan hisseye sahip gerçek kişi ortakların kimliği, gerçek kişilerde kimlik tespiti usulüne göre tespit edilir.",
+   "gold_kbs": ["kb_operasyon", "kb_kvkk_masak"],
+   "gold_chunks": [["kb_operasyon::OP-02_tuzel_hesap_acilisi.md::1"], ["kb_kvkk_masak::masak_bankalar_sib_rehberi.pdf::6"]]},
+
+  {"question": "Bir müşteri hakkında şüpheli işlem bildirimi değerlendirmesi başlatıldı. Bu müşterinin KYC bilgilerini ne zaman güncelliyoruz, müşteriye bildirimden söz edebilir miyiz ve bunu açıklamanın yaptırımı nedir?",
+   "answer": "Şüpheli işlem değerlendirmesi başlatılması bir tetikleyici olaydır; güncelleme periyodik süre beklenmeden yapılır ve müşteriye bildirim yapıldığı bilgisi verilmez. Şüpheli işlem bildiriminde bulunulduğu, işleme taraf olanlar dahil kimseye açıklanamaz; ihlal edenlere 1-3 yıl hapis ve 5.000 güne kadar adli para cezası verilir.",
+   "gold_kbs": ["kb_operasyon", "kb_kvkk_masak"],
+   "gold_chunks": [["kb_operasyon::OP-04_kyc_guncelleme.md::1"], ["kb_kvkk_masak::masak_bankalar_sib_rehberi.pdf::10", "kb_kvkk_masak::5549_suc_gelirlerinin_aklanmasi_kanunu.pdf::9"]]},
+
+  {"question": "Bireysel müşteri mobil uygulamadan 20.000 TL'lik bir EFT'yi yanlış IBAN'a gönderdi. Bu EFT için alınabilecek azami ücret neydi, ve parayı nasıl geri alabiliriz?",
+   "answer": "Mobil/internet kanalında 1.000-50.000 TL arası EFT için azami ücret 2 TL'dir. Tamamlanmış transfer alıcının onayı olmadan geri alınamaz; talep aynı iş günü alıcı bankaya iletilir, alıcıya yanıt için 10 iş günü tanınır, onay verirse tutar iade edilir, vermezse müşteri yazılı bilgilendirilip yasal yollara yönlendirilir.",
+   "gold_kbs": ["kb_urun_ucret", "kb_operasyon"],
+   "gold_chunks": [["kb_urun_ucret::bireysel_tcmb_ucret_teblig_uygulama_talimati.pdf::27"], ["kb_operasyon::OP-06_eft_fast_iade.md::1"]]},
+
+  {"question": "Bankadan ayrılan bir çalışanın müşteri sırlarını saklama yükümlülüğü devam eder mi, ve davranış kurallarına göre iş gereği öğrenilen müşteri bilgileri banka içinde başka çalışanlarla paylaşılabilir mi?",
+   "answer": "Evet, sır saklama yükümlülüğü görevden ayrıldıktan sonra da devam eder. Davranış kurallarına göre bu bilgiler kişisel menfaat için kullanılamaz ve banka içinde ilgili olmayan çalışanlarla paylaşılamaz.",
+   "gold_kbs": ["kb_bddk", "kb_ik_etik"],
+   "gold_chunks": [["kb_bddk::sir_niteligindeki_bilgiler_yonetmeligi.pdf::5", "kb_bddk::5411_bankacilik_kanunu.pdf::116"], ["kb_ik_etik::nurolbank_davranis_kurallari_2025.pdf::30"]]},
+
+  {"question": "Bir çalışan mevzuata aykırı bir davranışı etik hattına bildirirse kimliği gizli tutulur mu, ve MASAK'a şüpheli işlem bildiren kişiler hakkında üçüncü kişilere bilgi verilebilir mi?",
+   "answer": "Bildirimler gizlidir; bildiren kişi adının açıklanmasını istemedikçe kimliği gizli tutulur ve bildirim anonim de yapılabilir. 5549'a göre şüpheli işlem bildiriminde bulunanlara dair, özel kanunlarda hüküm olsa dahi, mahkeme dışında üçüncü kişilere bilgi verilemez.",
+   "gold_kbs": ["kb_ik_etik", "kb_kvkk_masak"],
+   "gold_chunks": [["kb_ik_etik::isbank_etik_ilkeler_calisma_kurallari.pdf::35"], ["kb_kvkk_masak::5549_suc_gelirlerinin_aklanmasi_kanunu.pdf::15"]]},
+
+  {"question": "Bireysel müşteri kullandığı ihtiyaç kredisinden vazgeçmek istiyor. Kaç gün içinde cayabilir, ve krediyi verirken tahsis ücreti olarak en fazla ne kadar alabilirdik?",
+   "answer": "Tüketici, 14 gün içinde gerekçe göstermeden ve cezai şart ödemeden tüketici kredisi sözleşmesinden cayabilir. Kredi tahsis ücreti kullandırılan kredi anaparasının binde beşini geçemez.",
+   "gold_kbs": ["kb_tuketici", "kb_urun_ucret"],
+   "gold_chunks": [["kb_tuketici::6502_tuketicinin_korunmasi_kanunu.pdf::31"], ["kb_urun_ucret::bireysel_tcmb_ucret_teblig_uygulama_talimati.pdf::17"]]},
+
+  {"question": "Tüketici kredisi taksitlerini ödemeyen müşteride borcun tamamını muaccel kılabilmek için kaç taksitin ödenmemiş olması ve ne kadar süreli uyarı gerekir, ve sınıflandırma yönetmeliğine göre tüketici kredilerinde donuk alacak olarak sınıflandırmanın bankanın ihtiyarında olduğu eşik tutar nedir?",
+   "answer": "Birbirini izleyen en az iki taksitte temerrüt ve tüketiciye en az 30 gün süre veren muacceliyet uyarısı gerekir. Tüketici kredilerinde bir borçludan olan 500 TL ve altındaki toplam alacağın donuk alacak sayılması bankanın ihtiyarındadır (borçlunun bilanço içi borçlarının %1'ini geçmemek şartıyla).",
+   "gold_kbs": ["kb_tuketici", "kb_bddk"],
+   "gold_chunks": [["kb_tuketici::6502_tuketicinin_korunmasi_kanunu.pdf::34"], ["kb_bddk::kredilerin_siniflandirilmasi_karsiliklar_yonetmeligi.pdf::14"]]},
+
+  {"question": "Yurt dışında kurulu bir firmadan destek hizmeti almak istiyoruz. BDDK mevzuatı bu durumda hangi şartı arıyor, ve yeterlilik kararı olmayan bir ülkeye müşteri kişisel verisi aktarmak için KVKK ne öngörüyor?",
+   "answer": "Firmanın faaliyet gösterdiği ülke düzenlemelerinde Kurumun bilgi ve belgeleri zamanında, eksiksiz edinmesine ve denetim yapmasına engel bulunmaması zorunludur. KVKK'ya göre yeterlilik kararı yoksa, işleme şartlarından biri bulunmalı, ilgili kişinin o ülkede haklarını kullanabilmesi mümkün olmalı ve taraflarca uygun güvencelerden biri sağlanmalıdır (bunlar da yoksa yalnızca arızi hallerde, ör. açık rızayla).",
+   "gold_kbs": ["kb_bddk", "kb_kvkk_masak"],
+   "gold_chunks": [["kb_bddk::destek_hizmeti_yonetmeligi.pdf::14"], ["kb_kvkk_masak::6698_kvkk.pdf::12", "kb_kvkk_masak::6698_kvkk.pdf::14"]]},
+
+  {"question": "Bireysel hesap açılışında hangi kimlik belgelerini kabul ediyoruz, ve MASAK'a göre kimlik tespiti ne zaman tamamlanmış olmalıdır?",
+   "answer": "T.C. kimlik kartı, nüfus cüzdanı, pasaport veya sürücü belgesi kabul edilir; mobil kanalda yalnızca çipli kimlik kartı. Kimlik tespiti iş ilişkisi tesisinden veya işlem yapılmadan önce tamamlanmalıdır.",
+   "gold_kbs": ["kb_operasyon", "kb_kvkk_masak"],
+   "gold_chunks": [["kb_operasyon::OP-01_bireysel_hesap_acilisi.md::1"], ["kb_kvkk_masak::masak_bankalar_sib_rehberi.pdf::3"]]},
+
+  {"question": "Hesap açılışında KVKK ile ilgili hangi kaydı tutuyoruz, ve müşteri kişisel verileriyle ilgili bize başvurursa talebini en geç kaç günde sonuçlandırmalıyız?",
+   "answer": "KVKK aydınlatma metninin müşteriye verildiğine dair kayıt tutulur. Veri sorumlusu başvuruyu en geç 30 gün içinde ücretsiz sonuçlandırır (ayrı bir maliyet gerekirse Kurul tarifesindeki ücret alınabilir).",
+   "gold_kbs": ["kb_operasyon", "kb_kvkk_masak"],
+   "gold_chunks": [["kb_operasyon::OP-01_bireysel_hesap_acilisi.md::1"], ["kb_kvkk_masak::6698_kvkk.pdf::21"]]},
+
+  {"question": "KVKK'ya göre kişisel veriler hangi durumlarda açık rıza olmadan işlenebilir, ve müşteri sırrı niteliğindeki bilgileri müşterinin açık rızasına dayanarak üçüncü kişilerle paylaşabilir miyiz?",
+   "answer": "Kanunlarda açıkça öngörülmesi, sözleşmenin kurulması veya ifası için gerekli olması, veri sorumlusunun hukuki yükümlülüğü gibi şartlardan biri varsa açık rıza aranmaz. Ancak müşteri sırrı niteliğindeki bilgiler, istisnalar dışında, KVKK uyarınca açık rıza alınsa dahi müşteriden talep veya talimat olmaksızın üçüncü kişilerle paylaşılamaz.",
+   "gold_kbs": ["kb_kvkk_masak", "kb_bddk"],
+   "gold_chunks": [["kb_kvkk_masak::6698_kvkk.pdf::4"], ["kb_bddk::5411_bankacilik_kanunu.pdf::119"]]},
+
+  {"question": "Kartını kaybeden müşteriye yeni kart kaç iş günü içinde gönderilir, ve mevzuata göre kart yenilemelerinden ne zaman ücret alınabilir?",
+   "answer": "Talep halinde yeni kart 5 iş günü içinde kayıtlı adrese gönderilir; ücret güncel tarifeye göre belirlenir. Mevzuata göre ikiden sonraki kart yenilemelerinde kartın maliyeti kadar (tedarik, basım, kişiselleştirme, gönderim) ücret alınabilir.",
+   "gold_kbs": ["kb_operasyon", "kb_urun_ucret"],
+   "gold_chunks": [["kb_operasyon::OP-03_kart_blokaj_ve_itiraz.md::1"], ["kb_urun_ucret::bireysel_tkbb_ucretlendirilebilecek_urunler_izahname.pdf::23", "kb_urun_ucret::bireysel_emlak_katilim_urun_hizmet_ucretleri.pdf::3"]]},
+
+  {"question": "Etik ilkelere göre müşteriyi ürünler hakkında nasıl bilgilendirmeliyiz, ve tüketici kredisinde sözleşme öncesi bilgi formu müşteriye ne zaman verilmelidir?",
+   "answer": "Müşteriye ürün ve hizmetler hakkında açık, doğru, tutarlı, eksiksiz ve zamanında bilgi verilmeli; yanıltıcı ifadelerden kaçınılmalıdır. Sözleşme öncesi bilgi formu sözleşmenin kurulmasından makul bir süre önce verilmelidir.",
+   "gold_kbs": ["kb_ik_etik", "kb_tuketici"],
+   "gold_chunks": [["kb_ik_etik::vakifbank_etik_ilkeler_politikasi.pdf::13", "kb_ik_etik::isbank_etik_ilkeler_calisma_kurallari.pdf::5"], ["kb_tuketici::6502_tuketicinin_korunmasi_kanunu.pdf::30"]]},
+
+  {"question": "Aylık net geliri 40.000 TL olan yeni bir müşteriye ilk yıl tüm kredi kartları için toplam en fazla ne kadar limit verilebilir, ve müşteri yıllık üyelik ücreti olmayan kart isterse limit değerlendirmesinde farklı kriter uygulanabilir mi?",
+   "answer": "İlk yıl toplam limit aylık ortalama net gelirin iki katını, yani 80.000 TL'yi aşamaz. Aidatsız kart limitinde aidatlı kartın değerlendirme kriterleri aynen uygulanmalıdır; farklı kriter uygulanamaz.",
+   "gold_kbs": ["kb_tuketici", "kb_urun_ucret"],
+   "gold_chunks": [["kb_tuketici::5464_banka_kartlari_kredi_kartlari_kanunu.pdf::13"], ["kb_urun_ucret::bireysel_tcmb_ucret_teblig_uygulama_talimati.pdf::20"]]},
+
+  {"question": "Bireysel vadesiz hesap açarken müşteriden hangi belgeleri alıyoruz, ve mevzuata göre hesap açılışında müşteriyi hangi konularda bilgilendirmemiz gerekir?",
+   "answer": "Geçerli kimlik belgesi, adres teyidi (MERNİS ya da son 3 aylık fatura), hesap açılış sözleşmesi ve KVKK aydınlatma kaydı alınır. Hesap açılışında mevduatın koşulları, sigortalanan tutarı, zamanaşımı halinde yapılacak uygulamalar, vadesiz hesapta mevcudu geri alma hakkı ve uygulanacak faiz gibi konularda bilgi verilmelidir.",
+   "gold_kbs": ["kb_operasyon", "kb_bddk"],
+   "gold_chunks": [["kb_operasyon::OP-01_bireysel_hesap_acilisi.md::1"], ["kb_bddk::mevduat_katilim_fonu_yonetmeligi.pdf::6"]]},
+
+  {"question": "Müşteri internetten yapılmış, tanımadığı bir kart harcamasına itiraz ediyor. Hesap özetinden itibaren kaç gün içinde itiraz edebilir, ve kanuna göre iletişim araçlarıyla yapılan hukuka aykırı kullanımlardan kart hamili sorumlu tutulabilir mi?",
+   "answer": "Hesap özeti tarihinden itibaren en geç 60 gün içinde itiraz edilebilir (1.000 TL altındaki tutarlar inceleme süresince geçici iade edilir, inceleme en geç 45 günde sonuçlanır). Harcama belgesi düzenlenmeden iletişim araçlarıyla veya sipariş formuyla yapılan alımlardaki hukuka aykırı kullanımlardan kart hamili sorumlu tutulamaz.",
+   "gold_kbs": ["kb_operasyon", "kb_tuketici"],
+   "gold_chunks": [["kb_operasyon::OP-03_kart_blokaj_ve_itiraz.md::2"], ["kb_tuketici::5464_banka_kartlari_kredi_kartlari_kanunu.pdf::19"]]},
+
+  {"question": "Tüzel hesap açılışında imza sirkülerini hangi şekilde alıyoruz, ve MASAK'a göre temsile yetkili kişinin kimliği kimlik belgesi üzerinden tespit edilemezse ne kullanılabilir?",
+   "answer": "İmza sirküleri noter onaylı olarak alınır. Temsilcinin kimliği kimlik belgesiyle tespit edilemezse, kimlik bilgilerini içeren ve noter onaylı vekâletname veya imza sirküleri üzerinden tespit yapılabilir.",
+   "gold_kbs": ["kb_operasyon", "kb_kvkk_masak"],
+   "gold_chunks": [["kb_operasyon::OP-02_tuzel_hesap_acilisi.md::1"], ["kb_kvkk_masak::masak_bankalar_sib_rehberi.pdf::5"]]}
+]
